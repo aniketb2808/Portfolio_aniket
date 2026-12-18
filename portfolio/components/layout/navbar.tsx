@@ -99,14 +99,12 @@ export function Navbar() {
               )}
             </motion.button>
 
-            <a
-              href="TODO: resume"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/resume"
               className="px-4 py-2 text-sm font-medium text-electric-400 border border-electric-400/30 rounded-full hover:bg-electric-400/10 transition-all"
             >
               Resume
-            </a>
+            </Link>
           </div>
         </motion.div>
       </motion.nav>
@@ -175,9 +173,7 @@ export function Navbar() {
               ))}
 
               <motion.a
-                href="TODO: resume"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/resume"
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: navItems.length * 0.1 }}

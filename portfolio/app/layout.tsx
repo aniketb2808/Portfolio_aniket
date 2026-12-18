@@ -7,6 +7,7 @@ import { ScrollProgress } from "@/components/layout/scroll-progress";
 import { Preloader } from "@/components/layout/preloader";
 import { CustomCursor } from "@/components/layout/custom-cursor";
 import { GradientBackground } from "@/components/layout/gradient-background";
+import { RouteTransition } from "@/components/layout/route-transition";
 
 export const metadata: Metadata = {
   title: "Aniket Murlidhar Barapatre | Full-Stack Developer",
@@ -74,7 +75,9 @@ export default function RootLayout({
             <Navbar />
 
             {/* Main content */}
-            <main className="relative z-10">{children}</main>
+            <main className="relative z-10">
+              <RouteTransition>{children}</RouteTransition>
+            </main>
 
             {/* Footer placeholder */}
             <footer className="relative z-10 border-t border-electric-400/10 py-8 px-4 text-center text-sm text-gray-500">
