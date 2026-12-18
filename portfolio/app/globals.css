@@ -162,10 +162,21 @@ button {
   transition: all var(--motion-duration-base) var(--motion-easing-smooth);
 }
 
-/* Smooth Transitions */
-@media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
-  }
+/* Mask gradients for smooth edges */
+.mask-gradient {
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
 }
 
